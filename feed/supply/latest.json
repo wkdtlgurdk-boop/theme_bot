@@ -1,613 +1,15 @@
 {
-  "date": "20261204",
+  "date": "20261207",
   "window": [
-    "11/30",
     "12/1",
     "12/2",
     "12/3",
-    "12/4"
+    "12/4",
+    "12/7"
   ],
   "source": "supply-sheet",
-  "generated_at": "2026-12-04T21:03:08+09:00",
+  "generated_at": "2026-12-07T21:03:19+09:00",
   "days": [
-    {
-      "date": "20261130",
-      "label": "11/30",
-      "window_labels": [
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/30"
-      ],
-      "generated_at": "2026-11-30T09:05:22+09:00",
-      "stocks": [
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "amount": 1450229,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "amount": 968593,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "009150",
-          "name": "삼성전기",
-          "amount": 327241,
-          "blocks": [
-            "기관/KOSPI",
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "122630",
-          "name": "KODEX 레버리지",
-          "amount": 146133,
-          "blocks": [
-            "기관/KOSPI",
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "402340",
-          "name": "SK스퀘어",
-          "amount": 89376,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "039490",
-          "name": "키움증권",
-          "amount": 53828,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "069500",
-          "name": "KODEX 200",
-          "amount": 44981,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "298040",
-          "name": "효성중공업",
-          "amount": 37186,
-          "blocks": [
-            "기관/KOSPI",
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "277810",
-          "name": "레인보우로보틱스",
-          "amount": 34083,
-          "blocks": [
-            "기관/KOSDAQ",
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "000150",
-          "name": "두산",
-          "amount": 26212,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "233740",
-          "name": "KODEX 코스닥150레버리지",
-          "amount": 26157,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "053800",
-          "name": "안랩",
-          "amount": 25680,
-          "blocks": [
-            "기관/KOSDAQ",
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "016360",
-          "name": "삼성증권",
-          "amount": 24577,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "000270",
-          "name": "기아",
-          "amount": 21519,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "068270",
-          "name": "셀트리온",
-          "amount": 21273,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "086790",
-          "name": "하나금융지주",
-          "amount": 20478,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "034730",
-          "name": "SK",
-          "amount": 18941,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "472150",
-          "name": "TIGER 배당커버드콜액티브",
-          "amount": 18318,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "000500",
-          "name": "가온전선",
-          "amount": 18046,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "007660",
-          "name": "이수페타시스",
-          "amount": 17518,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "005935",
-          "name": "삼성전자우",
-          "amount": 17478,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "006800",
-          "name": "미래에셋증권",
-          "amount": 17079,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "071050",
-          "name": "한국금융지주",
-          "amount": 17052,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "218410",
-          "name": "RFHIC",
-          "amount": 16256,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "316140",
-          "name": "우리금융지주",
-          "amount": 15975,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "017670",
-          "name": "SK텔레콤",
-          "amount": 14854,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "055550",
-          "name": "신한지주",
-          "amount": 14548,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "414780",
-          "name": "TIGER 차이나과창판STAR50(합성)",
-          "amount": 14501,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "003490",
-          "name": "대한항공",
-          "amount": 14467,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "005380",
-          "name": "현대차",
-          "amount": 14087,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "078600",
-          "name": "대주전자재료",
-          "amount": 13991,
-          "blocks": [
-            "기관/KOSDAQ",
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "066570",
-          "name": "LG전자",
-          "amount": 13588,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "036930",
-          "name": "주성엔지니어링",
-          "amount": 13431,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "0193T0",
-          "name": "KODEX SK하이닉스단일종목레버리지",
-          "amount": 12728,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "005490",
-          "name": "POSCO홀딩스",
-          "amount": 12597,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "396500",
-          "name": "TIGER 반도체TOP10",
-          "amount": 12574,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "000810",
-          "name": "삼성화재",
-          "amount": 12560,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "102110",
-          "name": "TIGER 200",
-          "amount": 12286,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "005940",
-          "name": "NH투자증권",
-          "amount": 12014,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "381180",
-          "name": "TIGER 미국필라델피아반도체나스닥",
-          "amount": 11443,
-          "blocks": [
-            "외인/KOSPI"
-          ]
-        },
-        {
-          "code": "030530",
-          "name": "원익홀딩스",
-          "amount": 11138,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "298380",
-          "name": "에이비엘바이오",
-          "amount": 10900,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "133690",
-          "name": "TIGER 미국나스닥100",
-          "amount": 10848,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "032830",
-          "name": "삼성생명",
-          "amount": 10600,
-          "blocks": [
-            "기관/KOSPI"
-          ]
-        },
-        {
-          "code": "222800",
-          "name": "심텍",
-          "amount": 10324,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "196170",
-          "name": "알테오젠",
-          "amount": 9404,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "092870",
-          "name": "엑시콘",
-          "amount": 8044,
-          "blocks": [
-            "기관/KOSDAQ",
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "095340",
-          "name": "ISC",
-          "amount": 7923,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "170920",
-          "name": "엘티씨",
-          "amount": 7656,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "035900",
-          "name": "JYP Ent.",
-          "amount": 7590,
-          "blocks": [
-            "기관/KOSDAQ",
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "263860",
-          "name": "지니언스",
-          "amount": 7370,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "031980",
-          "name": "피에스케이홀딩스",
-          "amount": 7076,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "073490",
-          "name": "LIG아큐버",
-          "amount": 6918,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "347850",
-          "name": "디앤디파마텍",
-          "amount": 6805,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "403870",
-          "name": "HPSP",
-          "amount": 6412,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "058610",
-          "name": "에스피지",
-          "amount": 6249,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "086520",
-          "name": "에코프로",
-          "amount": 6240,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "080220",
-          "name": "제주반도체",
-          "amount": 5986,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "121600",
-          "name": "나노신소재",
-          "amount": 5965,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "131970",
-          "name": "두산테스나",
-          "amount": 5599,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "036540",
-          "name": "SFA반도체",
-          "amount": 5160,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "064290",
-          "name": "인텍플러스",
-          "amount": 5086,
-          "blocks": [
-            "기관/KOSDAQ"
-          ]
-        },
-        {
-          "code": "043260",
-          "name": "성호전자",
-          "amount": 4994,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "319660",
-          "name": "피에스케이",
-          "amount": 4672,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "252990",
-          "name": "샘씨엔에스",
-          "amount": 4362,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "031330",
-          "name": "에스에이엠티",
-          "amount": 3707,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "253590",
-          "name": "네오셈",
-          "amount": 3589,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "086450",
-          "name": "동국제약",
-          "amount": 3442,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "204620",
-          "name": "글로벌텍스프리",
-          "amount": 3236,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "214450",
-          "name": "파마리서치",
-          "amount": 2939,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "356860",
-          "name": "티엘비",
-          "amount": 2633,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        },
-        {
-          "code": "456010",
-          "name": "아이씨티케이",
-          "amount": 2608,
-          "blocks": [
-            "외인/KOSDAQ"
-          ]
-        }
-      ]
-    },
     {
       "date": "20261201",
       "label": "12/1",
@@ -3008,6 +2410,639 @@
           "code": "078600",
           "name": "대주전자재료",
           "amount": 1181,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "20261207",
+      "label": "12/7",
+      "window_labels": [
+        "12/1",
+        "12/2",
+        "12/3",
+        "12/4",
+        "12/7"
+      ],
+      "generated_at": "2026-12-07T21:03:07+09:00",
+      "stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "amount": 72581,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "252670",
+          "name": "KODEX 200선물인버스2X",
+          "amount": 35582,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "267250",
+          "name": "HD현대",
+          "amount": 34298,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "010130",
+          "name": "고려아연",
+          "amount": 33534,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "003550",
+          "name": "LG",
+          "amount": 32320,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "011200",
+          "name": "HMM",
+          "amount": 30896,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "229200",
+          "name": "KODEX 코스닥150",
+          "amount": 29428,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "003490",
+          "name": "대한항공",
+          "amount": 29293,
+          "blocks": [
+            "기관/KOSPI",
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "064400",
+          "name": "LG씨엔에스",
+          "amount": 27081,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "034730",
+          "name": "SK",
+          "amount": 25487,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "381180",
+          "name": "TIGER 미국필라델피아반도체나스닥",
+          "amount": 22362,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "133690",
+          "name": "TIGER 미국나스닥100",
+          "amount": 18611,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "017670",
+          "name": "SK텔레콤",
+          "amount": 18560,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "0197X0",
+          "name": "SOL SK하이닉스선물단일종목인버스2X",
+          "amount": 18243,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "amount": 18065,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "010170",
+          "name": "대한광통신",
+          "amount": 17214,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "amount": 16557,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "amount": 14660,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "028260",
+          "name": "삼성물산",
+          "amount": 14031,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "006400",
+          "name": "삼성SDI",
+          "amount": 13073,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "006260",
+          "name": "LS",
+          "amount": 12967,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "356680",
+          "name": "엑스게이트",
+          "amount": 12861,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "003230",
+          "name": "삼양식품",
+          "amount": 12479,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "053800",
+          "name": "안랩",
+          "amount": 12324,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "298040",
+          "name": "효성중공업",
+          "amount": 11770,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "158430",
+          "name": "아톤",
+          "amount": 11626,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "amount": 11045,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "010140",
+          "name": "삼성중공업",
+          "amount": 10970,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "078930",
+          "name": "GS",
+          "amount": 10300,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "456010",
+          "name": "아이씨티케이",
+          "amount": 10076,
+          "blocks": [
+            "기관/KOSDAQ",
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "263860",
+          "name": "지니언스",
+          "amount": 9741,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "329180",
+          "name": "HD현대중공업",
+          "amount": 9667,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "102110",
+          "name": "TIGER 200",
+          "amount": 9545,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "amount": 9334,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "114800",
+          "name": "KODEX 인버스",
+          "amount": 9053,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "amount": 8902,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "amount": 8679,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "012750",
+          "name": "에스원",
+          "amount": 8348,
+          "blocks": [
+            "기관/KOSPI"
+          ]
+        },
+        {
+          "code": "347700",
+          "name": "스피어",
+          "amount": 8235,
+          "blocks": [
+            "기관/KOSDAQ",
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "amount": 8145,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "053300",
+          "name": "한국정보인증",
+          "amount": 8085,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "055550",
+          "name": "신한지주",
+          "amount": 7486,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "196170",
+          "name": "알테오젠",
+          "amount": 7182,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "138040",
+          "name": "메리츠금융지주",
+          "amount": 7149,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "012450",
+          "name": "한화에어로스페이스",
+          "amount": 6483,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "126340",
+          "name": "비나텍",
+          "amount": 6394,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "000270",
+          "name": "기아",
+          "amount": 6304,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "277810",
+          "name": "레인보우로보틱스",
+          "amount": 6284,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "amount": 6115,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "009540",
+          "name": "HD한국조선해양",
+          "amount": 6080,
+          "blocks": [
+            "외인/KOSPI"
+          ]
+        },
+        {
+          "code": "052400",
+          "name": "코나아이",
+          "amount": 5285,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "214450",
+          "name": "파마리서치",
+          "amount": 5042,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "295310",
+          "name": "에이치브이엠",
+          "amount": 4628,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "310210",
+          "name": "보로노이",
+          "amount": 4410,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "226950",
+          "name": "올릭스",
+          "amount": 4188,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "290550",
+          "name": "디케이티",
+          "amount": 3830,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "078600",
+          "name": "대주전자재료",
+          "amount": 3819,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "121600",
+          "name": "나노신소재",
+          "amount": 3763,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "241710",
+          "name": "코스메카코리아",
+          "amount": 3734,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "236200",
+          "name": "슈프리마",
+          "amount": 3345,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "437730",
+          "name": "삼현",
+          "amount": 3294,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "035900",
+          "name": "JYP Ent.",
+          "amount": 3267,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "203650",
+          "name": "드림시큐리티",
+          "amount": 2842,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "319660",
+          "name": "피에스케이",
+          "amount": 2831,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "041510",
+          "name": "에스엠",
+          "amount": 2706,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "095610",
+          "name": "테스",
+          "amount": 2703,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "083650",
+          "name": "비에이치아이",
+          "amount": 2676,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "042510",
+          "name": "라온시큐어",
+          "amount": 2579,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "053610",
+          "name": "프로텍",
+          "amount": 2351,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "425420",
+          "name": "티에프이",
+          "amount": 2122,
+          "blocks": [
+            "외인/KOSDAQ"
+          ]
+        },
+        {
+          "code": "054920",
+          "name": "한컴위드",
+          "amount": 1941,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "159010",
+          "name": "아스플로",
+          "amount": 1922,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "354320",
+          "name": "알멕",
+          "amount": 1773,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "141080",
+          "name": "리가켐바이오",
+          "amount": 1609,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "030520",
+          "name": "한컴",
+          "amount": 1222,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "232140",
+          "name": "와이씨",
+          "amount": 1103,
+          "blocks": [
+            "기관/KOSDAQ"
+          ]
+        },
+        {
+          "code": "064290",
+          "name": "인텍플러스",
+          "amount": 1055,
           "blocks": [
             "기관/KOSDAQ"
           ]
