@@ -1,0 +1,645 @@
+{
+  "monday": "2026-12-21",
+  "friday": "2026-12-25",
+  "trading_days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+  ],
+  "themes": [
+    {
+      "keyword": "우주항공",
+      "days": 2,
+      "dates": [
+        "2026-12-22",
+        "2026-12-24"
+      ],
+      "week_return": 18.02,
+      "leader": "AP위성",
+      "stocks": [
+        "AP위성",
+        "그린광학",
+        "루미르",
+        "세아베스틸지주",
+        "에이치브이엠",
+        "인텔리안테크",
+        "한국항공우주"
+      ]
+    },
+    {
+      "keyword": "완성차",
+      "days": 2,
+      "dates": [
+        "2026-12-21",
+        "2026-12-24"
+      ],
+      "week_return": 15.23,
+      "leader": "현대차",
+      "stocks": [
+        "기아",
+        "현대모비스",
+        "현대차"
+      ]
+    },
+    {
+      "keyword": "통신장비",
+      "days": 2,
+      "dates": [
+        "2026-12-21",
+        "2026-12-24"
+      ],
+      "week_return": 8.63,
+      "leader": "에치에프알",
+      "stocks": [
+        "LIG아큐버",
+        "RFHIC",
+        "RF머트리얼즈",
+        "쏠리드",
+        "에치에프알",
+        "우리로",
+        "케이엠더블유"
+      ]
+    },
+    {
+      "keyword": "로봇",
+      "days": 2,
+      "dates": [
+        "2026-12-21",
+        "2026-12-24"
+      ],
+      "week_return": 6.58,
+      "leader": "디아이씨",
+      "stocks": [
+        "LG전자",
+        "디아이씨",
+        "신성델타테크",
+        "케이엔알시스템",
+        "한국피아이엠",
+        "한라캐스트",
+        "현대무벡스"
+      ]
+    },
+    {
+      "keyword": "보안주",
+      "days": 1,
+      "dates": [
+        "2026-12-24"
+      ],
+      "week_return": 19.0,
+      "leader": "지니언스",
+      "stocks": [
+        "이글루",
+        "지니언스"
+      ]
+    },
+    {
+      "keyword": "클라우드·데이터센터·SI",
+      "days": 1,
+      "dates": [
+        "2026-12-24"
+      ],
+      "week_return": 12.53,
+      "leader": "LG씨엔에스",
+      "stocks": [
+        "DB",
+        "LG씨엔에스",
+        "NHN",
+        "SK텔레콤",
+        "삼성에스디에스"
+      ]
+    },
+    {
+      "keyword": "바이오",
+      "days": 1,
+      "dates": [
+        "2026-12-21"
+      ],
+      "week_return": 11.45,
+      "leader": "마크로젠",
+      "stocks": [
+        "로킷헬스케어",
+        "마크로젠",
+        "쓰리빌리언",
+        "아이엠바이오로직스",
+        "지씨지놈"
+      ]
+    },
+    {
+      "keyword": "방산",
+      "days": 1,
+      "dates": [
+        "2026-12-21"
+      ],
+      "week_return": 10.61,
+      "leader": "한화에어로스페이스",
+      "stocks": [
+        "LIG디펜스앤에어로스페이스",
+        "한화시스템",
+        "한화에어로스페이스"
+      ]
+    },
+    {
+      "keyword": "자동차 부품",
+      "days": 1,
+      "dates": [
+        "2026-12-21"
+      ],
+      "week_return": 10.05,
+      "leader": "삼미금속",
+      "stocks": [
+        "HL만도",
+        "명신산업",
+        "삼미금속"
+      ]
+    },
+    {
+      "keyword": "비철·희귀금속",
+      "days": 1,
+      "dates": [
+        "2026-12-23"
+      ],
+      "week_return": 9.9,
+      "leader": "유니온",
+      "stocks": [
+        "고려아연",
+        "노바텍",
+        "유니온",
+        "제이에스링크",
+        "현대비앤지스틸"
+      ]
+    },
+    {
+      "keyword": "자율주행",
+      "days": 1,
+      "dates": [
+        "2026-12-21"
+      ],
+      "week_return": 9.79,
+      "leader": "현대오토에버",
+      "stocks": [
+        "MDS테크",
+        "슈어소프트테크",
+        "현대오토에버"
+      ]
+    },
+    {
+      "keyword": "보안·인증(양자암호·토큰증권)",
+      "days": 1,
+      "dates": [
+        "2026-12-21"
+      ],
+      "week_return": 5.23,
+      "leader": "더즌",
+      "stocks": [
+        "더즌",
+        "드림시큐리티",
+        "미래에셋증권",
+        "아톤",
+        "키움증권"
+      ]
+    },
+    {
+      "keyword": "원자력·발전설비",
+      "days": 1,
+      "dates": [
+        "2026-12-23"
+      ],
+      "week_return": 5.05,
+      "leader": "한전기술",
+      "stocks": [
+        "두산에너빌리티",
+        "오르비텍",
+        "포스코인터내셔널",
+        "한전기술",
+        "현대건설"
+      ]
+    },
+    {
+      "keyword": "보안·인증·핀테크",
+      "days": 1,
+      "dates": [
+        "2026-12-22"
+      ],
+      "week_return": 0.42,
+      "leader": "한컴위드",
+      "stocks": [
+        "안랩",
+        "코나아이",
+        "한국정보인증",
+        "한컴위드"
+      ]
+    },
+    {
+      "keyword": "반도체 후공정",
+      "days": 1,
+      "dates": [
+        "2026-12-24"
+      ],
+      "week_return": -0.85,
+      "leader": "네오셈",
+      "stocks": [
+        "네오셈",
+        "엑시콘"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "AP위성",
+      "week_return": 36.86,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "그린광학",
+      "week_return": 35.83,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "마크로젠",
+      "week_return": 32.73,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "DB",
+      "week_return": 25.92,
+      "days": 1,
+      "theme": "클라우드·데이터센터·SI"
+    },
+    {
+      "name": "디아이씨",
+      "week_return": 23.97,
+      "days": 2,
+      "theme": "로봇"
+    },
+    {
+      "name": "에치에프알",
+      "week_return": 23.9,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "이글루",
+      "week_return": 22.44,
+      "days": 1,
+      "theme": "보안주"
+    },
+    {
+      "name": "지씨지놈",
+      "week_return": 20.34,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "현대오토에버",
+      "week_return": 19.26,
+      "days": 1,
+      "theme": "자율주행"
+    },
+    {
+      "name": "현대차",
+      "week_return": 18.76,
+      "days": 2,
+      "theme": "완성차"
+    },
+    {
+      "name": "NHN",
+      "week_return": 16.67,
+      "days": 1,
+      "theme": "클라우드·데이터센터·SI"
+    },
+    {
+      "name": "한화에어로스페이스",
+      "week_return": 16.48,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "기아",
+      "week_return": 15.84,
+      "days": 1,
+      "theme": "완성차"
+    },
+    {
+      "name": "유니온",
+      "week_return": 15.68,
+      "days": 1,
+      "theme": "비철·희귀금속"
+    },
+    {
+      "name": "지니언스",
+      "week_return": 15.56,
+      "days": 1,
+      "theme": "보안주"
+    },
+    {
+      "name": "루미르",
+      "week_return": 13.7,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "인텔리안테크",
+      "week_return": 13.5,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "HL만도",
+      "week_return": 12.45,
+      "days": 1,
+      "theme": "자동차 부품"
+    },
+    {
+      "name": "현대비앤지스틸",
+      "week_return": 12.06,
+      "days": 1,
+      "theme": "비철·희귀금속"
+    },
+    {
+      "name": "현대건설",
+      "week_return": 11.82,
+      "days": 1,
+      "theme": "원자력·발전설비"
+    },
+    {
+      "name": "한국항공우주",
+      "week_return": 11.76,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "노바텍",
+      "week_return": 11.12,
+      "days": 1,
+      "theme": "비철·희귀금속"
+    },
+    {
+      "name": "RFHIC",
+      "week_return": 11.12,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "현대모비스",
+      "week_return": 11.08,
+      "days": 2,
+      "theme": "완성차"
+    },
+    {
+      "name": "안랩",
+      "week_return": 11.01,
+      "days": 1,
+      "theme": "보안·인증·핀테크"
+    },
+    {
+      "name": "제이에스링크",
+      "week_return": 10.85,
+      "days": 1,
+      "theme": "비철·희귀금속"
+    },
+    {
+      "name": "삼미금속",
+      "week_return": 10.55,
+      "days": 1,
+      "theme": "자동차 부품"
+    },
+    {
+      "name": "LIG아큐버",
+      "week_return": 10.34,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "쏠리드",
+      "week_return": 9.9,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "미래에셋증권",
+      "week_return": 9.75,
+      "days": 1,
+      "theme": "보안·인증(양자암호·토큰증권)"
+    },
+    {
+      "name": "LIG디펜스앤에어로스페이스",
+      "week_return": 9.71,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "LG전자",
+      "week_return": 9.63,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "LG씨엔에스",
+      "week_return": 7.83,
+      "days": 1,
+      "theme": "클라우드·데이터센터·SI"
+    },
+    {
+      "name": "세아베스틸지주",
+      "week_return": 7.55,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "아이엠바이오로직스",
+      "week_return": 7.42,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "두산에너빌리티",
+      "week_return": 7.42,
+      "days": 1,
+      "theme": "원자력·발전설비"
+    },
+    {
+      "name": "명신산업",
+      "week_return": 7.14,
+      "days": 1,
+      "theme": "자동차 부품"
+    },
+    {
+      "name": "에이치브이엠",
+      "week_return": 6.93,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "삼성에스디에스",
+      "week_return": 6.82,
+      "days": 1,
+      "theme": "클라우드·데이터센터·SI"
+    },
+    {
+      "name": "케이엠더블유",
+      "week_return": 6.71,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "키움증권",
+      "week_return": 6.65,
+      "days": 1,
+      "theme": "보안·인증(양자암호·토큰증권)"
+    },
+    {
+      "name": "포스코인터내셔널",
+      "week_return": 6.37,
+      "days": 1,
+      "theme": "원자력·발전설비"
+    },
+    {
+      "name": "한화시스템",
+      "week_return": 5.65,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "슈어소프트테크",
+      "week_return": 5.6,
+      "days": 1,
+      "theme": "자율주행"
+    },
+    {
+      "name": "케이엔알시스템",
+      "week_return": 5.48,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "SK텔레콤",
+      "week_return": 5.41,
+      "days": 1,
+      "theme": "클라우드·데이터센터·SI"
+    },
+    {
+      "name": "한라캐스트",
+      "week_return": 5.24,
+      "days": 2,
+      "theme": "로봇"
+    },
+    {
+      "name": "MDS테크",
+      "week_return": 4.52,
+      "days": 1,
+      "theme": "자율주행"
+    },
+    {
+      "name": "더즌",
+      "week_return": 4.36,
+      "days": 1,
+      "theme": "보안·인증(양자암호·토큰증권)"
+    },
+    {
+      "name": "드림시큐리티",
+      "week_return": 3.62,
+      "days": 1,
+      "theme": "보안·인증(양자암호·토큰증권)"
+    },
+    {
+      "name": "신성델타테크",
+      "week_return": 2.28,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "현대무벡스",
+      "week_return": 2.18,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "한국정보인증",
+      "week_return": 2.04,
+      "days": 1,
+      "theme": "보안·인증·핀테크"
+    },
+    {
+      "name": "아톤",
+      "week_return": 1.75,
+      "days": 1,
+      "theme": "보안·인증(양자암호·토큰증권)"
+    },
+    {
+      "name": "한전기술",
+      "week_return": 1.23,
+      "days": 1,
+      "theme": "원자력·발전설비"
+    },
+    {
+      "name": "한컴위드",
+      "week_return": 0.85,
+      "days": 1,
+      "theme": "보안·인증·핀테크"
+    },
+    {
+      "name": "쓰리빌리언",
+      "week_return": 0.73,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "RF머트리얼즈",
+      "week_return": 0.56,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "엑시콘",
+      "week_return": -0.15,
+      "days": 1,
+      "theme": "반도체 후공정"
+    },
+    {
+      "name": "고려아연",
+      "week_return": -0.2,
+      "days": 1,
+      "theme": "비철·희귀금속"
+    },
+    {
+      "name": "네오셈",
+      "week_return": -1.54,
+      "days": 1,
+      "theme": "반도체 후공정"
+    },
+    {
+      "name": "오르비텍",
+      "week_return": -1.61,
+      "days": 1,
+      "theme": "원자력·발전설비"
+    },
+    {
+      "name": "우리로",
+      "week_return": -2.1,
+      "days": 1,
+      "theme": "통신장비"
+    },
+    {
+      "name": "한국피아이엠",
+      "week_return": -2.7,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "로킷헬스케어",
+      "week_return": -3.96,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "코나아이",
+      "week_return": -12.21,
+      "days": 1,
+      "theme": "보안·인증·핀테크"
+    }
+  ]
+}
