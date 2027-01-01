@@ -1,0 +1,548 @@
+{
+  "monday": "2026-12-28",
+  "friday": "2027-01-01",
+  "trading_days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "themes": [
+    {
+      "keyword": "바이오",
+      "days": 3,
+      "dates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "week_return": 28.89,
+      "leader": "바이넥스",
+      "stocks": [
+        "마크로젠",
+        "바이넥스",
+        "바이오니아",
+        "삼천당제약",
+        "소마젠",
+        "쓰리빌리언",
+        "알지노믹스",
+        "알테오젠",
+        "제이에스링크",
+        "지씨지놈",
+        "한올바이오파마"
+      ]
+    },
+    {
+      "keyword": "의료AI·의료기기",
+      "days": 2,
+      "dates": [
+        "2026-12-28",
+        "2026-12-30"
+      ],
+      "week_return": 31.12,
+      "leader": "뷰노",
+      "stocks": [
+        "드림씨아이에스",
+        "로킷헬스케어",
+        "루닛",
+        "뷰노",
+        "씨어스"
+      ]
+    },
+    {
+      "keyword": "2차전지 소재",
+      "days": 2,
+      "dates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "week_return": 20.08,
+      "leader": "에코프로머티",
+      "stocks": [
+        "나노신소재",
+        "대주전자재료",
+        "삼아알미늄",
+        "에코프로",
+        "에코프로머티",
+        "에코프로비엠",
+        "엘앤에프"
+      ]
+    },
+    {
+      "keyword": "태양광·풍력",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 22.08,
+      "leader": "HD현대에너지솔루션",
+      "stocks": [
+        "HD현대에너지솔루션",
+        "OCI홀딩스",
+        "SK이터닉스",
+        "씨에스윈드",
+        "한화솔루션"
+      ]
+    },
+    {
+      "keyword": "ESS",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 19.84,
+      "leader": "서진시스템",
+      "stocks": [
+        "SK이노베이션",
+        "삼성SDI",
+        "서진시스템"
+      ]
+    },
+    {
+      "keyword": "우주항공",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 11.9,
+      "leader": "스피어",
+      "stocks": [
+        "스피어",
+        "쎄트렉아이",
+        "에이치브이엠",
+        "인텔리안테크",
+        "한국항공우주"
+      ]
+    },
+    {
+      "keyword": "로봇",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 11.81,
+      "leader": "클로봇",
+      "stocks": [
+        "씨메스로보틱스",
+        "클로봇",
+        "휴림로봇"
+      ]
+    },
+    {
+      "keyword": "엔터테인먼트",
+      "days": 1,
+      "dates": [
+        "2026-12-30"
+      ],
+      "week_return": 8.94,
+      "leader": "JYP Ent.",
+      "stocks": [
+        "JYP Ent.",
+        "에스엠",
+        "하이브"
+      ]
+    },
+    {
+      "keyword": "정보보안·디지털인증",
+      "days": 1,
+      "dates": [
+        "2026-12-30"
+      ],
+      "week_return": 8.17,
+      "leader": "한컴위드",
+      "stocks": [
+        "드림시큐리티",
+        "라온시큐어",
+        "한국정보인증",
+        "한컴위드"
+      ]
+    },
+    {
+      "keyword": "희귀금속(희토류)",
+      "days": 1,
+      "dates": [
+        "2026-12-28"
+      ],
+      "week_return": 7.06,
+      "leader": "유니온",
+      "stocks": [
+        "노바텍",
+        "유니온",
+        "현대비앤지스틸"
+      ]
+    },
+    {
+      "keyword": "방산",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 6.08,
+      "leader": "한화시스템",
+      "stocks": [
+        "LIG디펜스앤에어로스페이스",
+        "한화시스템",
+        "한화에어로스페이스",
+        "현대로템"
+      ]
+    },
+    {
+      "keyword": "전력기기",
+      "days": 1,
+      "dates": [
+        "2026-12-29"
+      ],
+      "week_return": 2.46,
+      "leader": "HD현대일렉트릭",
+      "stocks": [
+        "HD현대일렉트릭",
+        "LS ELECTRIC",
+        "산일전기",
+        "효성중공업"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "소마젠",
+      "week_return": 114.22,
+      "days": 2,
+      "theme": "바이오"
+    },
+    {
+      "name": "뷰노",
+      "week_return": 46.4,
+      "days": 1,
+      "theme": "의료AI·의료기기"
+    },
+    {
+      "name": "드림씨아이에스",
+      "week_return": 42.59,
+      "days": 1,
+      "theme": "의료AI·의료기기"
+    },
+    {
+      "name": "서진시스템",
+      "week_return": 41.53,
+      "days": 1,
+      "theme": "ESS"
+    },
+    {
+      "name": "바이넥스",
+      "week_return": 41.15,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "마크로젠",
+      "week_return": 38.03,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "HD현대에너지솔루션",
+      "week_return": 34.89,
+      "days": 1,
+      "theme": "태양광·풍력"
+    },
+    {
+      "name": "에코프로머티",
+      "week_return": 34.58,
+      "days": 2,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "삼천당제약",
+      "week_return": 32.14,
+      "days": 2,
+      "theme": "바이오"
+    },
+    {
+      "name": "바이오니아",
+      "week_return": 30.23,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "OCI홀딩스",
+      "week_return": 27.31,
+      "days": 1,
+      "theme": "태양광·풍력"
+    },
+    {
+      "name": "로킷헬스케어",
+      "week_return": 24.54,
+      "days": 1,
+      "theme": "의료AI·의료기기"
+    },
+    {
+      "name": "씨어스",
+      "week_return": 22.73,
+      "days": 1,
+      "theme": "의료AI·의료기기"
+    },
+    {
+      "name": "나노신소재",
+      "week_return": 22.08,
+      "days": 1,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "대주전자재료",
+      "week_return": 21.74,
+      "days": 1,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "한화솔루션",
+      "week_return": 21.7,
+      "days": 1,
+      "theme": "태양광·풍력"
+    },
+    {
+      "name": "알지노믹스",
+      "week_return": 21.27,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "에코프로비엠",
+      "week_return": 21.1,
+      "days": 2,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "클로봇",
+      "week_return": 20.33,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "루닛",
+      "week_return": 19.33,
+      "days": 2,
+      "theme": "의료AI·의료기기"
+    },
+    {
+      "name": "한컴위드",
+      "week_return": 18.44,
+      "days": 1,
+      "theme": "정보보안·디지털인증"
+    },
+    {
+      "name": "에이치브이엠",
+      "week_return": 17.64,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "스피어",
+      "week_return": 16.82,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "SK이터닉스",
+      "week_return": 16.62,
+      "days": 1,
+      "theme": "태양광·풍력"
+    },
+    {
+      "name": "에코프로",
+      "week_return": 15.57,
+      "days": 2,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "한화시스템",
+      "week_return": 14.23,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "현대비앤지스틸",
+      "week_return": 14.22,
+      "days": 1,
+      "theme": "희귀금속(희토류)"
+    },
+    {
+      "name": "삼아알미늄",
+      "week_return": 12.99,
+      "days": 1,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "엘앤에프",
+      "week_return": 12.54,
+      "days": 1,
+      "theme": "2차전지 소재"
+    },
+    {
+      "name": "JYP Ent.",
+      "week_return": 11.98,
+      "days": 1,
+      "theme": "엔터테인먼트"
+    },
+    {
+      "name": "쎄트렉아이",
+      "week_return": 11.55,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "삼성SDI",
+      "week_return": 10.54,
+      "days": 1,
+      "theme": "ESS"
+    },
+    {
+      "name": "인텔리안테크",
+      "week_return": 10.46,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "씨에스윈드",
+      "week_return": 9.9,
+      "days": 1,
+      "theme": "태양광·풍력"
+    },
+    {
+      "name": "유니온",
+      "week_return": 9.68,
+      "days": 1,
+      "theme": "희귀금속(희토류)"
+    },
+    {
+      "name": "한올바이오파마",
+      "week_return": 9.27,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "쓰리빌리언",
+      "week_return": 8.62,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "드림시큐리티",
+      "week_return": 8.33,
+      "days": 1,
+      "theme": "정보보안·디지털인증"
+    },
+    {
+      "name": "알테오젠",
+      "week_return": 8.27,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "제이에스링크",
+      "week_return": 8.09,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "씨메스로보틱스",
+      "week_return": 7.87,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "하이브",
+      "week_return": 7.7,
+      "days": 1,
+      "theme": "엔터테인먼트"
+    },
+    {
+      "name": "SK이노베이션",
+      "week_return": 7.46,
+      "days": 1,
+      "theme": "ESS"
+    },
+    {
+      "name": "휴림로봇",
+      "week_return": 7.22,
+      "days": 1,
+      "theme": "로봇"
+    },
+    {
+      "name": "에스엠",
+      "week_return": 7.13,
+      "days": 1,
+      "theme": "엔터테인먼트"
+    },
+    {
+      "name": "지씨지놈",
+      "week_return": 6.46,
+      "days": 1,
+      "theme": "바이오"
+    },
+    {
+      "name": "LIG디펜스앤에어로스페이스",
+      "week_return": 6.4,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "한국정보인증",
+      "week_return": 5.39,
+      "days": 1,
+      "theme": "정보보안·디지털인증"
+    },
+    {
+      "name": "HD현대일렉트릭",
+      "week_return": 4.17,
+      "days": 1,
+      "theme": "전력기기"
+    },
+    {
+      "name": "산일전기",
+      "week_return": 3.45,
+      "days": 1,
+      "theme": "전력기기"
+    },
+    {
+      "name": "한국항공우주",
+      "week_return": 3.05,
+      "days": 1,
+      "theme": "우주항공"
+    },
+    {
+      "name": "한화에어로스페이스",
+      "week_return": 2.04,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "현대로템",
+      "week_return": 1.64,
+      "days": 1,
+      "theme": "방산"
+    },
+    {
+      "name": "효성중공업",
+      "week_return": 1.46,
+      "days": 1,
+      "theme": "전력기기"
+    },
+    {
+      "name": "LS ELECTRIC",
+      "week_return": 0.77,
+      "days": 1,
+      "theme": "전력기기"
+    },
+    {
+      "name": "라온시큐어",
+      "week_return": 0.53,
+      "days": 1,
+      "theme": "정보보안·디지털인증"
+    },
+    {
+      "name": "노바텍",
+      "week_return": -2.73,
+      "days": 1,
+      "theme": "희귀금속(희토류)"
+    }
+  ]
+}
